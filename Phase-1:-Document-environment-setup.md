@@ -40,6 +40,7 @@ The lab follows a hub-and-spoke model centered around a network monitoring node.
 - Runs Suricata (IDS) and Zeek (network analysis)
 - Captures and analyzes all traffic from the analysis network
 - Provides dashboards and logs for investigation
+<img width="667" height="457" alt="image" src="https://github.com/user-attachments/assets/e29af8d4-a723-4498-aef5-78928729950b" />
 
 ---
 
