@@ -58,6 +58,7 @@ The lab follows a hub-and-spoke model centered around a network monitoring node.
 - Static analysis of malware samples
 - Network simulation services (Fake DNS, INetSim if used)
 - Artifact extraction and decoding
+<img width="715" height="334" alt="image" src="https://github.com/user-attachments/assets/6d6c8701-a4cf-4624-9dc1-527b2c8db42c" />
 
 ---
 
@@ -75,6 +76,7 @@ The lab follows a hub-and-spoke model centered around a network monitoring node.
 - Malware execution (detonation environment)
 - Dynamic and behavioral analysis
 - Debugging and reverse engineering
+<img width="1005" height="886" alt="image" src="https://github.com/user-attachments/assets/a044b393-dcb7-47bd-a689-516a45eb45af" />
 
 ---
 
